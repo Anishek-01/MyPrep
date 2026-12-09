@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPrep | Personal Study Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="#">MyPrep<span>.</span></a>
+    <p>Your personal coding & interview notebook</p>
+    <button id="themeBtn" class="theme-btn" type="button">☀️</button>
+</header>
+
+<main class="layout">
+
+    <aside class="sidebar">
+        <h3>MY NOTEBOOK</h3>
+
+        <button class="nav-btn active" data-type="dsa">
+            <span>⌘</span> DSA Questions
+        </button>
+
+        <button class="nav-btn" data-type="interview">
+            <span>▤</span> Interview Notes
+        </button>
+
+        <div class="sidebar-note">
+            <strong>MyPrep</strong>
+            <p>Your questions, examples and explanations in one place.</p>
+        </div>
+    </aside>
+
+    <section class="content">
+
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">MY PERSONAL NOTEBOOK</p>
+                <h1 id="pageTitle">DSA Questions</h1>
+                <p id="pageDescription">
+                    Keep your coding problems and solutions together.
+                </p>
+            </div>
+
+            <button id="addBtn" class="primary-btn" type="button">
+                + Add Question
+            </button>
+        </div>
+
+        <div class="toolbar">
+            <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search questions..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Topics</option>
+            </select>
+        </div>
+
+        <div class="workspace">
+
+            <div class="question-list">
+                <h3 id="listHeading">Questions</h3>
+                <div id="questionList"></div>
+            </div>
+
+            <article class="detail-panel" id="detailPanel">
+                <div class="empty-state">
+                    <div class="empty-icon">📖</div>
+                    <h2>Select a question</h2>
+                    <p>Choose a question from the list to read its details.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+
+<!-- ADD / EDIT QUESTION FORM -->
+<div class="modal hidden" id="questionModal">
+    <div class="modal-box">
+
+        <div class="modal-heading">
+            <div>
+                <p class="eyebrow">MY NOTEBOOK</p>
+                <h2 id="formTitle">Add a Question</h2>
+            </div>
+            <button id="closeModal" class="close-btn" type="button">×</button>
+        </div>
+
+        <form id="questionForm">
+
+            <label for="noteType">Notebook</label>
+            <select id="noteType" required>
+                <option value="dsa">DSA & Coding Questions</option>
+                <option value="interview">Interview Questions</option>
+            </select>
+
+            <label for="noteCategory">Topic / Category</label>
+            <input id="noteCategory" required
+                   placeholder="Example: Array, Core Java, Spring Boot">
+
+            <label for="noteTitle">Question Title</label>
+            <input id="noteTitle" required
+                   placeholder="Enter question title">
+
+            <label for="noteQuestion">Question / Description</label>
+            <textarea id="noteQuestion" rows="4" required
+                      placeholder="Write the complete question..."></textarea>
+
+            <label for="noteExamples">Examples</label>
+            <textarea id="noteExamples" rows="4"
+                      placeholder="Input, output and example explanation..."></textarea>
+
+            <label for="noteExplanation">Explanation / Notes</label>
+            <textarea id="noteExplanation" rows="4"
+                      placeholder="Write your explanation or interview answer..."></textarea>
+
+            <label for="noteCode">Java Code (optional)</label>
+            <textarea id="noteCode" rows="7"
+                      placeholder="Paste your Java solution here..."></textarea>
+
+            <label for="noteComplexity">Time & Space Complexity (optional)</label>
+            <input id="noteComplexity"
+                   placeholder="Example: Time O(n), Space O(n)">
+
+            <div class="form-actions">
+                <button type="button" id="cancelBtn" class="cancel-btn">
+                    Cancel
+                </button>
+                <button type="submit" class="primary-btn">
+                    Save Question
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
