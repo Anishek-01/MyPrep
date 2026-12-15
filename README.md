@@ -35,30 +35,27 @@ Theme Switching: Supports light and dark themes.
 
 **Project Structure**
 
-<img width="955" height="222" alt="Screenshot 2026-12-15 082708" src="https://github.com/user-attachments/assets/a776e7be-782e-4ba7-bc19-01ed0f7c564d" />
+<img width="903" height="220" alt="Screenshot 2026-12-15 083118" src="https://github.com/user-attachments/assets/d0049c9a-4ca1-4d94-8d5a-970b4e8f9370" />
+
 
 
 **How to Run**
 
-1.Clone the repository:
-<img width="897" height="67" alt="Screenshot 2026-12-15 082735" src="https://github.com/user-attachments/assets/a2b56fdf-543a-43e0-9ad2-cc131541cc68" />
-git clone https://github.com/Anishek-01/MyPrep.git
-
+1.Clone the repository: git clone https://github.com/Anishek-01/MyPrep.git
 2.Open the project folder.
-
 3.Open index.html in your browser.
-
 4.Start adding and managing your study notes.
+
 
 **Data Storage**
 
 The application uses browser LocalStorage to save questions, explanations, code snippets and theme preferences.
-
 No backend server or external database is required.
+
 
 **Learning Outcomes**
 
-Through this project, I gained practical experience in:
+****Through this project, I gained practical experience in:****
 
 1.DOM manipulation and event handling.
 2.JavaScript functions and application logic.
@@ -67,6 +64,12 @@ Through this project, I gained practical experience in:
 5.Using Local Storage for persistent client-side data.
 6.Building interactive user interfaces.
 
+
+**#PREVIEW**
+<img width="1893" height="872" alt="Screenshot 2026-12-15 082056" src="https://github.com/user-attachments/assets/eb324997-d75d-4c34-aff0-6d2600355a60" />
+<img width="1917" height="967" alt="Screenshot 2026-12-15 082025" src="https://github.com/user-attachments/assets/d6d16c2b-89b6-4f02-8767-55ae0af895d1" />
+
+
 **Future Improvements**
 
 1.Add user authentication.
@@ -74,8 +77,6 @@ Through this project, I gained practical experience in:
 3.Introduce database storage.
 4.Add synchronization across devices.
 
-<img width="1893" height="872" alt="Screenshot 2026-12-15 082056" src="https://github.com/user-attachments/assets/eb324997-d75d-4c34-aff0-6d2600355a60" />
-<img width="1917" height="967" alt="Screenshot 2026-12-15 082025" src="https://github.com/user-attachments/assets/d6d16c2b-89b6-4f02-8767-55ae0af895d1" />
 
 **Author**
 
