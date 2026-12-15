@@ -98,3 +98,6 @@ Through this project, I gained practical experience in:
 Anishek Kumar Singh
 
 GitHub: https://github.com/Anishek-01
+
+<img width="1893" height="872" alt="Screenshot 2026-12-15 082056" src="https://github.com/user-attachments/assets/eb324997-d75d-4c34-aff0-6d2600355a60" />
+<img width="1917" height="967" alt="Screenshot 2026-12-15 082025" src="https://github.com/user-attachments/assets/d6d16c2b-89b6-4f02-8767-55ae0af895d1" />
