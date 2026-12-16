@@ -12,25 +12,25 @@ It allows users to maintain coding questions, categorize topics, save explanatio
 
 # Features
 
-DSA Notebook: Organize data structures and algorithm questions.
+**DSA Notebook:** Organize data structures and algorithm questions.
 
-Interview Preparation: Maintain technical and interview notes.
+**Interview Preparation:** Maintain technical and interview notes.
 
-Add & Edit Questions: Create new notes and update existing ones.
+**Add & Edit Questions:** Create new notes and update existing ones.
 
-Delete Notes: Remove questions that are no longer needed.
+**Delete Notes:** Remove questions that are no longer needed.
 
-Search Functionality: Find questions using keywords.
+**Search Functionality:** Find questions using keywords.
 
-Category Filtering: Filter questions based on topics.
+**Category Filtering:** Filter questions based on topics.
 
-Code Storage: Save Java code solutions with questions.
+**Code Storage:** Save Java code solutions with questions.
 
-Complexity Analysis: Record time and space complexity.
+**Complexity Analysis:** Record time and space complexity.
 
-Persistent Storage: Uses browser LocalStorage to retain saved notes.
+**Persistent Storage:** Uses browser LocalStorage to retain saved notes.
 
-Theme Switching: Supports light and dark themes.
+**Theme Switching:** Supports light and dark themes.
 
 
 # Technologies Used
